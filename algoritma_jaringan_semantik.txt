@@ -1,0 +1,33 @@
+* Algoritma Jaringan Semantik Sederhana (Berdasarkan Gambar 3.4)
+  Studi Kasus : Representasi Pengetahuan Hewan dan Burung
+
+1.  Start
+
+2.  Set inisialisasi dictionary jaringan_semantik = kosong
+
+3.  Isi jaringan_semantik dengan data sesuai Gambar 3.4 di Buku:
+    - Node "Animal" : [("BREATHE", "Air")]
+    - Node "Bird"   : [("IS-A", "Animal"), ("HAS", "Wings"), ("TRAVEL", "Fly")]
+    - Node "Canary" : [("IS-A", "Bird")]
+    - Node "Penguin": [("IS-A", "Bird"), ("TRAVEL", "Walk")]
+    - Node "Tweety" : [("IS-A", "Canary")]
+
+4.  Tampilkan judul program "PROGRAM JARINGAN SEMANTIK (SESUAI BUKU)"
+
+5.  Buat fungsi cari_info(node) untuk mengambil data dari dictionary
+
+6.  Tentukan node yang ingin dicari (Contoh: "Bird")
+
+7.  Cek apakah nama node ada di dalam dictionary jaringan_semantik ?
+
+8.  Jika ya, lanjut ke langkah berikutnya. Jika tidak, tampilkan pesan error dan lompat ke langkah 12
+
+9.  Ambil list hubungan (relasi dan tujuan) untuk node tersebut
+
+10. Lakukan perulangan (loop) untuk setiap hubungan yang ditemukan
+
+11. Tampilkan informasi ke layar dengan format: "> [Node] [Relasi] [Objek Tujuan]"
+
+12. Ulangi langkah 6 sampai 11 untuk node lainnya (Canary, Penguin, Tweety, Animal)
+
+13. Stop

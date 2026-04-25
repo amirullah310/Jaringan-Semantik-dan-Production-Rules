@@ -1,0 +1,25 @@
+============================================================
+LAPORAN PROGRAM: SISTEM PRODUKSI (PRODUCTION RULES)
+============================================================
+
+1. DESKRIPSI PROGRAM
+Program ini menerapkan konsep Sistem Produksi (Production System), yaitu salah satu metode representasi pengetahuan yang menggunakan aturan-aturan dalam format "IF [kondisi] THEN [aksi]". Metode ini sering menjadi dasar dalam pembangunan Sistem Pakar (Expert System).
+
+2. STUDI KASUS: DIAGNOSA MEDIS
+Program ini dirancang untuk melakukan diagnosa penyakit sederhana berdasarkan gejala-gejala yang dirasakan oleh pasien. Program menyimpan aturan pakar medis untuk mengidentifikasi beberapa jenis kondisi kesehatan.
+
+3. DAFTAR ATURAN (RULES)
+Sistem memiliki 5 aturan utama yang digunakan untuk proses diagnosa:
+- Rule 1 (Meriang): IF sakit kepala, pusing, kedinginan, AND demam THEN Meriang.
+- Rule 2 (Diare): IF sakit perut AND mules THEN Diare.
+- Rule 3 (Flu): IF bersin, batuk, AND pilek THEN Flu.
+- Rule 4 (Maag): IF perih di ulu hati AND mual THEN Maag.
+- Rule 5 (Kelelahan): IF lemas AND pegal-pegal THEN Kelelahan.
+
+4. KOMPONEN SISTEM
+- Working Memory (Basis Data): Berupa list 'gejala' yang menampung fakta-fakta yang ditemukan pada pasien.
+- Knowledge Base (Basis Pengetahuan): Kumpulan aturan IF-THEN yang telah didefinisikan di dalam kode.
+- Inference Engine (Mekanisme Inferensi): Menggunakan struktur percabangan (if-elif-else) untuk mencocokkan gejala dengan aturan yang ada.
+
+5. KESIMPULAN
+Sistem produksi sangat handal dalam menangani masalah klasifikasi dan diagnosa karena logikanya yang modular dan mudah dipahami. Dengan sistem ini, pengetahuan seorang pakar dapat didigitalisasi ke dalam kode komputer sehingga dapat memberikan keputusan atau saran diagnosa secara otomatis berdasarkan fakta-fakta yang diberikan.

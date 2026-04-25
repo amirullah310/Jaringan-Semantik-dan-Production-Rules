@@ -1,0 +1,36 @@
+* Algoritma Sistem Produksi Diagnosa Medis (Production Rules)
+  Studi Kasus : Diagnosa Penyakit Berdasarkan Gejala yang Dirasakan
+
+1.  Start
+
+2.  Set inisialisasi list gejala = [masukkan fakta gejala di sini]
+
+3.  Tampilkan daftar gejala yang sedang dirasakan pasien ke layar
+
+4.  Cek Apakah gejala berisi "sakit kepala" AND "pusing" AND "kedinginan" AND "demam" ?
+
+    Jika ya, tampilkan logika "IF [Sakit kepala AND Pusing AND Kedinginan AND Demam] THEN [Meriang]" dan cetak hasil diagnosa "MERIANG".       Lanjut ke langkah 9
+
+    Jika tidak, lanjut ke langkah berikutnya
+
+5.  Cek Apakah gejala berisi "sakit perut" AND "mules" ?
+
+    Jika ya, tampilkan logika "IF [Sakit perut AND Mules] THEN [Diare]" dan cetak hasil diagnosa "DIARE". Lanjut ke langkah 9
+
+    Jika tidak, lanjut ke langkah berikutnya
+
+6. Cek Apakah gejala berisi "bersin" AND "batuk" AND "pilek" ?
+
+    Jika ya, tampilkan logika "IF [Bersin AND Batuk AND Pilek] THEN [Flu]" dan cetak hasil diagnosa "FLU". Lanjut ke langkah 9
+
+    Jika tidak, lanjut ke langkah berikutnya
+
+7. Cek Apakah gejala berisi "lemas" AND "pegal-pegal" ?
+
+    Jika ya, tampilkan logika "IF [Lemas AND Pegal-pegal] THEN [Kelelahan]" dan cetak hasil diagnosa "KELELAHAN". Lanjut ke Langkah 9
+
+    Jika tidak, lanjut ke langkah berikutnya
+
+8. Jika tidak ada satu pun aturan (IF) yang terpenuhi, tampilkan pesan "Hasil: Tidak ada aturan yang cocok dengan gejala."
+
+9. Stop

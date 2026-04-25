@@ -1,0 +1,29 @@
+============================================================
+LAPORAN PROGRAM: JARINGAN SEMANTIK SEDERHANA
+============================================================
+
+1. DESKRIPSI PROGRAM
+Program ini adalah implementasi dari konsep Jaringan Semantik (Semantic Network) dalam bidang Kecerdasan Buatan. Jaringan semantik digunakan untuk merepresentasikan pengetahuan dalam bentuk graf yang terdiri dari simpul (node) yang mewakili objek, dan busur (arc) yang mewakili hubungan antar objek tersebut.
+
+2. STUDI KASUS
+Program menggunakan studi kasus klasifikasi hewan dan burung berdasarkan referensi Gambar 3.4 pada buku "Konsep Kecerdasan Buatan". Objek yang digunakan meliputi:
+- Animal (Hewan)
+- Bird (Burung)
+- Canary (Burung Kenari)
+- Penguin
+- Tweety
+
+3. STRUKTUR HUBUNGAN (RELASI)
+Program mendefinisikan hubungan antar objek sebagai berikut:
+- "IS-A" (Adalah/Termasuk): Menunjukkan hierarki kelas (contoh: Canary IS-A Bird).
+- "HAS" (Mempunyai): Menunjukkan kepemilikan ciri fisik (contoh: Bird HAS Wings).
+- "TRAVEL" (Cara Berpindah): Menunjukkan perilaku (contoh: Bird TRAVEL Fly, Penguin TRAVEL Walk).
+- "BREATHE" (Bernapas): Menunjukkan fungsi biologis (contoh: Animal BREATHE Air).
+
+4. FITUR UTAMA
+- Dictionary Base: Menggunakan struktur data dictionary untuk akses data yang cepat.
+- Search Function: Fungsi 'cari_info' yang memungkinkan pengguna melihat seluruh relasi dari satu objek tertentu secara detail.
+- Scalability: Mudah diperluas dengan menambah node atau relasi baru.
+
+5. KESIMPULAN
+Jaringan semantik merupakan metode representasi pengetahuan yang sangat efektif untuk menggambarkan hubungan hierarki. Melalui program ini, kita dapat melihat bagaimana sifat-sifat suatu kelas (seperti Bird) dapat diturunkan atau dikaitkan dengan objek yang lebih spesifik (seperti Tweety), mempermudah sistem dalam memahami konteks hubungan antar objek.
