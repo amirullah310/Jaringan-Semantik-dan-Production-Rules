@@ -1,0 +1,28 @@
+============================================================
+LAPORAN PROGRAM: JARINGAN SEMANTIK (CLASS INHERITANCE)
+============================================================
+
+1. DESKRIPSI PROGRAM
+Program ini mengimplementasikan konsep Jaringan Semantik menggunakan paradigma Pemrograman Berorientasi Objek (OOP) di Python. Berbeda dengan pendekatan dictionary, program ini memanfaatkan fitur Inheritance (Pewarisan) untuk merepresentasikan hubungan hierarki "IS-A" secara alami melalui struktur class.
+
+2. STUDI KASUS
+Program memodelkan pengetahuan mengenai klasifikasi hewan dengan hierarki sebagai berikut:
+- Animal: Kelas dasar (Parent)
+- Bird: Turunan dari Animal
+- Canary: Turunan dari Bird
+- Penguin: Turunan dari Bird (dengan modifikasi sifat)
+- Tweety: Instansiasi dari Canary
+
+3. MEKANISME PEWARISAN (INHERITANCE)
+Program mendemonstrasikan bagaimana informasi mengalir dari kelas atas ke kelas bawah:
+- Pewarisan Sifat: Objek 'Tweety' otomatis memiliki atribut 'Wings' dan 'Air' tanpa perlu didefinisikan ulang, karena mewarisi dari Canary, Bird, dan Animal.
+- Hubungan IS-A: Diwakili secara struktural oleh 'class Subclass(Parent)'.
+- Hubungan HAS/TRAVEL/BREATHE: Direpresentasikan sebagai atribut instance yang diinisialisasi dalam konstruktor (__init__).
+
+4. FITUR UTAMA OOP
+- Method Overriding: Digunakan pada class Penguin untuk mengubah perilaku 'TRAVEL' dari 'Fly' menjadi 'Walk', mendemonstrasikan bahwa sifat turunan bisa lebih spesifik dari sifat induknya.
+- Super() Call: Menjamin bahwa proses inisialisasi pada kelas induk tetap dijalankan sehingga tidak ada informasi yang hilang saat terjadi pewarisan.
+- Dynamic Binding: Memungkinkan pemanggilan method 'tampilkan_info' yang sama pada berbagai objek namun menghasilkan output yang sesuai dengan identitas masing-masing objek.
+
+5. KESIMPULAN
+Implementasi Jaringan Semantik menggunakan Class Inheritance memberikan struktur yang lebih rapi dan efisien dalam pengelolaan memori serta penulisan kode. Pendekatan ini sangat cocok untuk sistem pakar yang memiliki hierarki pengetahuan yang dalam, karena setiap perubahan pada level induk akan otomatis diterapkan pada seluruh turunannya.

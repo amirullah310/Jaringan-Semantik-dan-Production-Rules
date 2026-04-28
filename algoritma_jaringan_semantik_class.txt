@@ -1,0 +1,38 @@
+* Algoritma Jaringan Semantik Berbasis Inheritance (Class)
+  Studi Kasus : Representasi Pengetahuan Menggunakan Pemrograman Berorientasi Objek
+
+1.  Start
+
+2.  Definisikan Class "Animal" sebagai Parent Class utama:
+    - Set atribut: BREATHE = "Air"
+    - Buat method "tampilkan_info" untuk mencetak atribut BREATHE
+
+3.  Definisikan Class "Bird" yang mewarisi (Inherit) dari Class "Animal":
+    - Set atribut tambahan: HAS = "Wings", TRAVEL = "Fly"
+    - Panggil method "tampilkan_info" milik Parent (Animal)
+    - Cetak atribut tambahan (HAS dan TRAVEL)
+
+4.  Definisikan Class "Canary" yang mewarisi dari Class "Bird":
+    - Set relasi IS-A = "Bird"
+    - Warisi seluruh method dan atribut dari Bird secara otomatis
+
+5.  Definisikan Class "Penguin" yang mewarisi dari Class "Bird":
+    - Set relasi IS-A = "Bird"
+    - Lakukan OVERRIDE (modifikasi) atribut TRAVEL menjadi "Walk"
+
+6.  Definisikan Class "Tweety" yang mewarisi dari Class "Canary":
+    - Set relasi IS-A = "Canary"
+    - Warisi seluruh silsilah sifat dari Canary, Bird, dan Animal
+
+7.  Tampilkan judul "JARINGAN SEMANTIK"
+
+8.  Inisialisasi objek (Instansiasi) untuk masing-masing kelas:
+    - binatang = Animal()
+    - burung = Bird()
+    - kenari = Canary()
+    - pinguin = Penguin()
+    - tweety = Tweety()
+
+9.  Panggil method "tampilkan_info()" dari setiap objek untuk membuktikan mekanisme pewarisan sifat (Inheritance) dan penimpaan sifat (Override)
+
+10. Stop
